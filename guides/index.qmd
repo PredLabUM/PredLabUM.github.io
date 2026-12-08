@@ -1,0 +1,5 @@
+---
+title: Guides
+---
+
+This section will collect practical guides to the tools, workflows, and methods used in research. Check back as the lab adds material.

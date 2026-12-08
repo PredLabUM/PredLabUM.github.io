@@ -1,0 +1,17 @@
+---
+title: Contributing
+---
+
+This wiki is maintained in the [PredLab GitHub organization](https://github.com/PredLabUM/PredLabUM.github.io). You can suggest a change with an issue or submit a pull request.
+
+## Add a page
+
+Write a page in Markdown or Quarto (`.qmd`), or add a Jupyter notebook (`.ipynb`). Add it to the sidebar in `_quarto.yml` so readers can find it. Every change merged into the main branch is published automatically.
+
+To preview the complete site locally, install [Quarto](https://quarto.org/docs/get-started/) and run:
+
+```sh
+quarto preview
+```
+
+The site renders saved notebook outputs without running code during publishing. Run notebooks and save their outputs before adding them. Only add material intended for public access.

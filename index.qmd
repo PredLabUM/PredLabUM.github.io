@@ -1,0 +1,21 @@
+---
+title: Welcome to the PredLab Wiki
+---
+
+A shared home for guides, tutorials, and resources from PredLab at Maastricht University.
+
+## Explore the wiki
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+### [Guides](guides/index.qmd)
+Practical information about tools, workflows, and methods.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### [Tutorials](tutorials/index.qmd)
+Step-by-step introductions to data analysis and other research topics.
+:::
+:::
+
+This wiki is growing. If you have an idea for a page or want to improve an existing one, see [Contributing](contributing.qmd).

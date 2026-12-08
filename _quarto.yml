@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: PredLab Wiki
+  description: Guides, tutorials, and resources from PredLab.
+  repo-url: https://github.com/PredLabUM/PredLabUM.github.io
+  repo-actions: [edit, issue]
+  search: true
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - text: Welcome
+        href: index.qmd
+      - section: Guides
+        contents:
+          - guides/index.qmd
+      - section: Tutorials
+        contents:
+          - tutorials/index.qmd
+      - text: Contributing
+        href: contributing.qmd
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+
+execute:
+  enabled: false
