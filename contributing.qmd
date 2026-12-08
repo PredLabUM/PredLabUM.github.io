@@ -2,7 +2,7 @@
 title: Contributing
 ---
 
-This wiki is maintained in the [PredLab GitHub organization](https://github.com/PredLabUM/PredLabUM.github.io). You can suggest a change with an issue or submit a pull request.
+This wiki is maintained in the [PredLab GitHub organization](https://github.com/PredLabUM/PredLabUM.github.io). Lab members with write access can edit pages and push directly to the main branch. You can also use an issue or a pull request when you would like feedback.
 
 ## Add a page
 
