@@ -2,4 +2,10 @@
 title: Tutorials
 ---
 
-- [Loading EEG data with MNE-Python](loading-eeg.ipynb): open a public recording, inspect its metadata, and plot the signal.
+## Loading EEG data with MNE-Python
+
+[Read the tutorial](loading-eeg.ipynb) to learn how to open a public EEG recording, inspect its metadata, and plot the signal.
+
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/PredLabUM/PredLabUM.github.io/main?urlpath=lab%2Ftree%2Ftutorials%2Floading-eeg.ipynb)
+
+Launch the notebook to run the MNE-Python code in your browser. Binder sessions are temporary, so download your work before leaving.
