@@ -21,6 +21,7 @@ website:
       - section: Tutorials
         contents:
           - tutorials/index.qmd
+          - tutorials/loading-eeg.ipynb
       - text: Contributing
         href: contributing.qmd
 

@@ -23,6 +23,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install notebook rendering tools
+        run: python -m pip install jupyter nbformat nbconvert
       - name: Render wiki
         run: quarto render
       - uses: actions/upload-pages-artifact@v3
