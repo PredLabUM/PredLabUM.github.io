@@ -17,6 +17,7 @@ website:
       - section: Guides
         contents:
           - guides/index.qmd
+          - guides/research-repositories.md
       - section: Tutorials
         contents:
           - tutorials/index.qmd
